@@ -887,6 +887,14 @@
 		<path name="headset-mic" />
 	</path>
 
+	<path name="handset-stereo-dmic-ef">
+		<path name="dmic-endfire" />
+	</path>
+
+	<path name="speaker-stereo-dmic-ef">
+		<path name="dmic-endfire" />
+	</path>
+
 	<path name="camcorder-mic-bf">
 		<ctl name="MI2S_TX Channels" value="Two" />
 		<ctl name="ADC1 Volume" value="4" />
